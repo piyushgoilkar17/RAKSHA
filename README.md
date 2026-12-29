@@ -1,4 +1,16 @@
-## Run the website locally
+# RAKSHA AI + SIH Drone 2026
+
+This repository keeps the RAKSHA frontend at the root and adds the complete
+SIH Drone 2026 system in [`sih-drone-system/`](sih-drone-system/). The system
+folder includes its API, database setup, Windows launcher, Pi services, edge AI,
+evidence pipeline, PX4 SITL mission support, YDLIDAR X2 publisher, and its own
+operations dashboard and project docs.
+
+See [`docs/SIH_DRONE_INTEGRATION.md`](docs/SIH_DRONE_INTEGRATION.md) for the
+repository map and startup guidance. The root RAKSHA frontend and the SIH
+operations dashboard are separate applications with separate backend contracts.
+
+## Run the root RAKSHA website locally
 
 ```bash
 npm install
