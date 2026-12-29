@@ -1,0 +1,42 @@
+# Python
+venv/
+.venv/
+.venv-sitl/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Node / Next.js
+node_modules/
+.next/
+coverage/
+
+# Runtime data (keep directory placeholders only)
+logs/*.jsonl
+logs/*.sqlite3*
+logs/evidence/*
+logs/launcher/
+logs/launcher-config.json
+logs/launcher-config.json.*
+!logs/.gitkeep
+!logs/evidence/.gitkeep
+
+# Models are restored separately and are not committed by default
+models/*.onnx
+!models/README.md
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+config/launcher-secrets.env
+config/railway-deploy-secrets.env
+.railway/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
