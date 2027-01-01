@@ -4,7 +4,7 @@ import { fetchLauncherStatus, fetchSummary, fetchSystemStatus } from '../../lib/
 import AutoRefresh from '../../components/AutoRefresh';
 
 const labels: Record<string,string> = {
-  raspberry_pi: 'Raspberry Pi', camera: 'Camera source', database: 'PostgreSQL / PostGIS', backend: 'Express backend', dashboard: 'Next.js dashboard', px4: 'PX4 runtime', vehicle: 'MAVLink vehicle', ai_detector: 'AI detector', evidence_pipeline: 'Evidence pipeline', telemetry: 'Telemetry worker', mission_worker: 'Mission worker',
+  raspberry_pi: 'Raspberry Pi', camera: 'Camera source', database: 'PostgreSQL / PostGIS', backend: 'Express backend', dashboard: 'Dashboard', px4: 'PX4 runtime', vehicle: 'MAVLink vehicle', ai_detector: 'AI detector', evidence_pipeline: 'Evidence pipeline', telemetry: 'Telemetry worker', mission_worker: 'Mission worker',
 };
 
 export default async function StatusPage() {
